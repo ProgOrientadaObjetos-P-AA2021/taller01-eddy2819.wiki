@@ -1,3 +1,5 @@
 # Eddy Camilo Guarnizo Paccha 
 
-             ## Tipos de diagramas UML
+             ##
+***
+ Tipos de diagramas UML
