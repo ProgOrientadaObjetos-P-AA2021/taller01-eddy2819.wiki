@@ -20,16 +20,16 @@ UML  es un lenguaje estandarizado de modelado. Está especialmente desarrollado 
                                                       |                                                                                                              
                                           ----------------------------------                                            
                                          |                                                                                                
-                                         |-----► Clases = ► Muestra la estructura del sistema,                                            
-                                         |                   subsistema o componente utilizando clases                                    
-                                         |                   con sus características, restricciones y relaciones:                        
-                                         |                   asociaciones, generalizaciones, dependencias, etc.                           
+                                         |-----► Clases = ►_ Muestra la estructura del sistema,                                            _
+                                         _|                   subsistema o componente utilizando clases                                    _
+                                         _|                   con sus características, restricciones y relaciones:                        _
+                                         _|                   asociaciones, generalizaciones, dependencias, etc._                           
                                          |                                                                                                
                                          |                                                                                                
-                                         |-----► Despliegue = ► Muestra componentes y dependencias entre ellos.                           
-                                         |                       Este tipo de diagramas se utiliza para el desarrollo basado              
-                                         |                       en componentes (CDB), para describir sistemas con arquitectura           
-                                         |                        orientada a servicios                                                   
+                                         |-----► Despliegue = ► _Muestra componentes y dependencias entre ellos.                           _
+                                         _|                       Este tipo de diagramas se utiliza para el desarrollo basado              _
+                                         _|                       en componentes (CDB), para describir sistemas con arquitectura           _
+                                         _|                        orientada a servicios     _                                              
                                          |                                                                                                
                                          |                                                                                                
                                          |-----► Objetos = ► Muestra la arquitectura del sistema como despliegue  de artefactos           
