@@ -2,5 +2,32 @@
 
             
 ***
- Tipos de diagramas UML
-(https://www.google.com/url?sa=i&url=https%3A%2F%2Ffolderit.net%2Fes%2Fblog%2Frefinando-uml-object-constraint-language-es%2F&psig=AOvVaw3YTb841N1cBvcBn_399Ooa&ust=1617924961432000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKjP8Kmm7e8CFQAAAAAdAAAAABAD)
+ ## Tipos de diagramas UML
+
+UML  es un lenguaje estandarizado de modelado. Está especialmente desarrollado para ayudar a todos los intervinientes en el desarrollo y modelado de un sistema o un producto software a describir, diseñar, especificar, visualizar, construir y documentar todos los artefactos que lo componen, sirviéndose de varios tipos de diagramas.
+
+                                                      --------------
+                                                     | **Diagramas UML**|
+                                                      --------------
+                                                             |
+                                                             |
+            ----------------------------------------------------------------------------------------------------------------
+            |                                                                                                              |
+       -----------------                                                                                              -----------------
+      | De  estructuras |                                                                                           | De comportamiento |                                             
+       -----------------                                                                                              -----------------
+             |
+             |
+       ----------
+      |
+      |
+      |
+      |
+      |
+      |
+        
+             
+
+
+
+
